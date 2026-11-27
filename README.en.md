@@ -64,7 +64,7 @@ The account itself (the Gmail or Microsoft account) is **not** deleted; only its
 
 ## Installation and use
 
-1. Download `VERIDEO Hesap Temizleyici Kurulum.exe` from the [Releases](../../releases) page and run it. The program installs into `Program Files\VERIDEO\Hesap Temizleyici`.
+1. Download and run the setup file: ⬇ [VERIDEO-Hesap-Temizleyici-Kurulum-2.1.1.exe](https://github.com/arasozek-gif/windows-mail-account-remover/releases/download/v2.1.1/VERIDEO-Hesap-Temizleyici-Kurulum-2.1.1.exe) (all versions: [Releases](../../releases)). The program installs into `Program Files\VERIDEO\Hesap Temizleyici`.
 2. Open the program; it asks for administrator rights. It scans automatically when it opens.
 3. Pick an account in the **Adres** (address) list at the top, or view all entries.
 4. Tick the rows you want to delete. Optionally switch on **Silmeden önce yedek al** (back up before deleting).

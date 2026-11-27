@@ -64,7 +64,7 @@ Hesabın kendisi (Gmail hesabı, Microsoft hesabı) **silinmez**; yalnızca bu b
 
 ## Kurulum ve kullanım
 
-1. [Releases](../../releases) sayfasından `VERIDEO Hesap Temizleyici Kurulum.exe` dosyasını indirip çalıştırın. Program `Program Files\VERIDEO\Hesap Temizleyici` klasörüne kurulur.
+1. Kurulum dosyasını indirip çalıştırın: ⬇ [VERIDEO-Hesap-Temizleyici-Kurulum-2.1.1.exe](https://github.com/arasozek-gif/windows-mail-account-remover/releases/download/v2.1.1/VERIDEO-Hesap-Temizleyici-Kurulum-2.1.1.exe) (tüm sürümler: [Releases](../../releases)). Program `Program Files\VERIDEO\Hesap Temizleyici` klasörüne kurulur.
 2. Programı açın; yönetici izni ister. Açılışta tarama kendiliğinden yapılır.
 3. Üstteki **Adres** listesinden bir hesap seçin ya da bütün kayıtları görün.
 4. Silmek istediğiniz satırları işaretleyin. İsterseniz **Silmeden önce yedek al** seçeneğini açın.
