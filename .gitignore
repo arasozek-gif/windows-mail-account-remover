@@ -1,0 +1,23 @@
+# Derleme çıktıları (exe'ler GitHub Releases'e konur, depoya değil)
+bin/
+*.exe
+*.pdb
+
+# Yedekler, günlükler ve kişisel veriler hiçbir zaman eklenmez
+*Yedek*/
+*.log
+*.db
+*.sqlite
+Login Data*
+Web Data*
+logins*.json
+cookies.sqlite*
+
+# Yerel ayarlar
+.claude/
+.vs/
+
+# Sistem dosyaları
+Thumbs.db
+desktop.ini
+.DS_Store
